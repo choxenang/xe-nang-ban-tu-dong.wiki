@@ -1,6 +1,6 @@
 Xe nâng bán tự động được chúng tôi phát triển đáp ứng đầy đủ 2 yếu tố đó là hiệu quả công việc cho người sử dụng và giá thành rẻ. Xe được lắp động cơ nâng và tải trọng làm việc của dòng xe nâng bán tự động 2 tấn 1.5 tấn 1 tấn chiều cao tối đa khi làm việc là 1m 2m 3m.
 
-Mời bạn có thể tham khảo một vài thông tin kĩ thuật [xe nâng điện kéo tay](https://choxenang.vn/danh-muc/xe-nang-ban-tu-dong/) về quy cách của xe xem có phù hợp với điều kiện kho bãi đang sử dụng không.
+Mời bạn có thể tham khảo một vài thông tin kĩ thuật [xe nâng bán tự động 2 tấn](https://choxenang.vn/danh-muc/xe-nang-ban-tu-dong/) 1.5 tấn 1 tấn về quy cách của xe xem có phù hợp với điều kiện kho bãi đang sử dụng không.
 
 ![](https://choxenang.vn/wp-content/uploads/2017/05/xe-nang-ban-tu-dong-1-tan-15-tan-nang-cao-16m-3m-14.jpg)
 
@@ -15,7 +15,7 @@ Mời bạn có thể tham khảo một vài thông tin kĩ thuật [xe nâng đ
 - Acquy: 12V xạc 220V
 - Chất liệu - KT bánh: Nynon/PU 180*50/ bánh tải 80mm*70mm
 
-![](![](https://choxenang.vn/wp-content/uploads/2017/05/xe-nang-ban-tu-dong-1-tan-15-tan-nang-cao-16m-3m-6.jpg))
+![](https://choxenang.vn/wp-content/uploads/2017/05/xe-nang-ban-tu-dong-1-tan-15-tan-nang-cao-16m-3m-6.jpg)
 
 Việc sử dụng các loại xe nâng bán tự động và các loại thiết bị khác cần phải được bảo dưỡng bảo trì thường xuyên để mang lại hiệu quả cũng như tăng tuổi thọ của thiết bị. Dưới đây chúng tôi sẽ chia sẻ một vài điều để sử dụng cũng như bảo dưỡng dòng xe này bạn tham khảo nhé.
 
@@ -25,7 +25,7 @@ Xe vận hành trơn tru và bền bỉ hơn. Đây là lý do đầu tiên khi�
 
 Hơn thế nữa, nó còn đảm bảo an toàn và tránh các rủi ro xảy ra hay máy móc bị hư hỏng giữa chừng. Từ đó, làm tăng hiệu quả công việc cũng như tiết kiệm được chi phí.
 
-Lý do thứ hai cần bảo trì bảo dưỡng xe nâng bán tự động thường xuyên đó chính là làm tăng tuổi thọ của xe.
+Lý do thứ hai cần bảo trì bảo dưỡng [xe nâng bán tự động](https://www.youtube.com/watch?v=ilH3fkBNUOs) thường xuyên đó chính là làm tăng tuổi thọ của xe.
 Các cụ ta vẫn có câu: “của bền tại người”. Thật vậy, việc xe có dùng được lâu dài hay không hoàn toàn phụ thuộc vào cách chúng ta “đối xử” với nó.
 
 Việc kiểm tra bảo dưỡng xe nâng bán tự động thường xuyên sẽ giúp phát hiện sớm một số trục trặc về máy móc. Qua đó, bạn có thể sỡm tìm cách khắc phục, sửa chữa giúp xe tránh được tình trạng làm việc trong điều kiện máy móc không tốt, làm giảm tuổi thọ của xe.
